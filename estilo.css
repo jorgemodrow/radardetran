@@ -27,6 +27,7 @@ div#linha {
 }
 
 input#ver {
+    cursor: pointer;
     background: rgb(0, 151, 0);
     color: white;
     height: 30pt;
@@ -57,4 +58,5 @@ input#kmh {
     border-radius: 2pt;
     height: 15pt;
     width: 100pt;
+
 }
