@@ -69,5 +69,4 @@ Este projeto foi desenvolvido para praticar conceitos de:
 - Alteração dinâmica de elementos HTML
 
 ## 📄 Licença
-
 Este projeto foi desenvolvido para fins de estudo e aprendizado. Sinta-se à vontade para utilizá-lo e modificá-lo.
